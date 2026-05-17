@@ -1,0 +1,13 @@
+{
+    "name": "Sounds",
+    "alias": "sounds",
+    "description": "",
+    "keywords": [],
+    "priority": 0,
+    "providers": [
+        "Modules\\Sounds\\Providers\\SoundsServiceProvider"
+    ],
+    "aliases": {},
+    "files": [],
+    "requires": []
+}
